@@ -22,7 +22,7 @@ Grundlagen sowie meine bisherigen Praxisprojekte für ein Praktikum vorzustellen
 - **CSS3 (Modularer Aufbau)**
    - Aufteilung in fünf übersichtliche Komponenten (componenten) (navbar.css, hero.css, sections.css, projects.css, footer.css), zentral eingebunden über style.css.
    - Einsatz von **CSS Custom Properties** für konsistente Farben, Schatten und Theme-Wechsel.
-- **JavaScript (Vanila JS - main.js):** 
+- **JavaScript (Vanilla JS - main.js):** 
    - Event-Listener und DOM-Manipulation für Theme-Switch, Projekt-Details, Navigation und Clipboard-Funktion.
 
 ## 📂 Projektstruktur
