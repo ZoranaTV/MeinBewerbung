@@ -1,0 +1,142 @@
+/*Projekte Grid und Projektkarten*/
+.projekte-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+    max-width: 1100px;
+    margin: 30px auto 0;
+}
+
+.projekt-karte {
+    position: relative;
+    overflow: hidden;
+    background: var(--card-bg);
+    padding: 24px;
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: left;
+    border-top: 4px solid var(--accent-color);
+}
+
+.projekt-karte:hover {
+    transform: translateY(-5px);
+}
+
+.projekt-header h3 {
+    margin: 10px 0 12px;
+    color: var(--heading-color);
+    font-size: 1.2rem;
+    min-height: 48px;
+}
+
+/*Status links-oben*/
+.projekt-status {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 4px 10px;
+    border-radius: 20px;
+}
+
+.projekt-status.fertig {
+    background-color: rgba(2, 132, 199, 0.15);
+    columns: var(--accent-color);
+}
+
+.projekt-status.arbeit {
+    background-color: rgba(148, 163, 184, 0.15);
+    color: var(--text-color);
+}
+
+.projekt-beschreibung {
+    line-height: 1.5;
+    margin-bottom: 16px;
+    font-size: 0.95rem;
+    min-height: 110px;
+}
+
+/*Tehnologie buttonstags*/
+.tech-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 18px;
+    min-height: 62px;
+    align-items: flex-start;
+}
+
+.tech-tags span {
+    font-size: 0.8rem;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 6px;
+    background-color: var(--bg-color);
+    color: var(--accent-color);
+    border: 1px solid rgba(2, 132, 199, 0.3);
+}
+
+/*Karten buttons*/
+.project-actions {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: auto;
+}
+
+.details-btn {
+    padding: 7px 15px;
+    background-color: var(--accent-color);
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: opacity 0.2s ease;
+}
+
+.details-btn:hover {
+    opacity: 0.9;
+}
+
+.github-link {
+    text-decoration: none;
+    color: var(--accent-color);
+    font-weight: 600;
+    font-size: 0.9rem;
+    padding: 6px 10px;
+    border-radius: 6px;
+    white-space: nowrap;
+    transition: background-color 0.2s ease;
+}
+
+.github-link:hover {
+    background-color: rgba(2, 132, 199, 0.15);
+}
+
+.projekt-details {
+    position: absolute;
+    top: 8px;
+    left: 12px;
+    right: 12px;
+    bottom: 88px;
+    background-color: var(--card-bg);
+    padding-top: 18px;
+    border-radius: 8px;
+    border: 1px solid rgba(2, 132, 199, 0.25);
+    overflow-y: auto;
+    line-height: 1.5;
+    z-index: 5;
+}
+.projekt-details.versteckt {
+    display: none;
+}
+
+.projekt-details p {
+    padding: 16px 20px;
+    margin: 0;
+}
+

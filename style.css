@@ -1,0 +1,80 @@
+@import url('componenten/navbar.css');
+@import url('componenten/hero.css');
+@import url(componenten/sections.css);
+@import url('componenten/projects.css');
+@import url('componenten/footer.css');
+
+/*CSS-Variabllen für einfaches Umschalten zwischen Light und Dark Mode*/
+:root {
+    --bg-color: #f4f6f9;
+    --card-bg: #ffffff;
+    --text-color: #333333;
+    --heading-color: #1e293b;
+    --accent-color: #0284c7;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+/*Farben wenn der dark Mode aktiv ist*/
+body.dark-mode {
+    --bg-color: #0f172a;
+    --card-bg: #1e293b;
+    --text-color: #e2e8f0;
+    --heading-color: #f8fafc;
+    --accent-color: #38bdf8;
+    --shadow: 0 4px 12px rgba(0, 0, 0, 0.4);   
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Arial, sans-serif;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/*Responsive Design*/
+@media (max-width: 768px) {
+    .reihe {
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .projekte-grid {
+        grid-template-columns: 1fr;
+    }
+    .hero-box {
+        flex-direction: column;
+        text-align: center;
+    }
+    .navigation {
+        flex-direction: column;
+        gap: 12px;
+    }
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .projekt-actions {
+        flex-direction: column;
+        align-items: stretch;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .reihe {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+
+

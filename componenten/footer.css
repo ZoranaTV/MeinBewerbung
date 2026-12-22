@@ -1,0 +1,41 @@
+/*Hilfsklasse zum Ein- und Ausblenden*/
+.vesteckt {
+    display: none;
+}
+
+/*Footer*/
+.footer {
+    text-align: center;
+    background-color: #1e293b;
+    color: white;
+    padding: 30px;
+    margin-top: 50px;
+}
+
+#copy-btn {
+    margin-top: 10px;
+    padding: 8px 16px;
+    background-color: #38bdf8;
+    color: #0f172a;
+    border: none;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#copy-btn:hover {
+    background-color: #7dd3fc;
+}
+
+#copy-status {
+    margin-top: 8px;
+    min-height: 24px;
+    font-size: 14px;
+    color: #4ade80;
+}
+
+.copyright {
+    margin-top: 20px;
+    font-size: 13px;
+    color: #94a3b8;
+}
