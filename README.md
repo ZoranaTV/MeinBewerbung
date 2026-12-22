@@ -5,7 +5,7 @@ zur Fachinformatiker/in für Anwendungsentwicklung (FIAE)** entwickelt, um meine
 Grundlagen sowie meine bisherigen Praxisprojekte für ein Praktikum vorzustellen.
 
 ## 🚀 Live-Demo
-(Link wird nach dem GitHub-Pages-Deployment ergänzt)
+**[Hier geht es zur Live-Webseite](https://zoranatv.github.io/MeinBewerbung/)**
 
 ## ✨ Funktionen & Inhalte der Webseite
 
