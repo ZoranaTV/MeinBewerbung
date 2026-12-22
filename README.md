@@ -14,6 +14,7 @@ Grundlagen sowie meine bisherigen Praxisprojekte für ein Praktikum vorzustellen
 - **Interaktive Projektkarten:** Ein- und Ausblenen technischer Projektdetails per Button-Klick sowie direkte Verlinkung zu den GitHub-Repositories (inkl. meines Python-Konsolenprojekts NewYearShop).
 - **Komfort-Funktionen:** One-Click-Kopierfunktion für die E-Mail-Adresse über die Clipboard-API mit Statusmeldung, aktive Menüpunkt-Hervorhebung (active-link) und dynamische Jahreszahl im Footer.
 - **Responsive Design:** Optimierte Darstellung für Desktop, Tablet und Smartphone mittels CSS Grid, Flexbox und Media Queries (768px & 480px).
+- **Datenschutz & Rechtssicherheit:** Umsetzung nach dem Prinzip der *Datensparsamkeit* (keine Cookies oder Tracking-Tools) sowie transparenter Hinweis im Footer zu Hosting (*GitHub Pages*) und privater Nutzung (*DDG / DSGVO*).
 
 ## 🛠️ Verwendete Technologien & Architektur 
 
