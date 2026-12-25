@@ -12,7 +12,7 @@ Grundlagen sowie meine bisherigen Praxisprojekte für ein Praktikum vorzustellen
 - **Strukturierte Sektionen:** Übersichtlicher Aufbau mit *Hero-Bereich, Über mich, Einblick in meine Umschulung, Meine Skills & Stärken* (Tech-Stack & Soft Skills), einer interaktiven *Lernweg-Timeline, Projketkarten* und *Kontaktbereich*.
 - **Dark/Light Mode:** Umschaltbares Farbschema über CSS Custom Properties (Variablen) und JavaScript.
 - **Interaktive Projektkarten:** Ein- und Ausblenen technischer Projektdetails per Button-Klick sowie direkte Verlinkung zu den GitHub-Repositories (inkl. meines Python-Konsolenprojekts NewYearShop).
-- **Komfort-Funktionen:** One-Click-Kopierfunktion für die E-Mail-Adresse über die Clipboard-API mit Statusmeldung, aktive Menüpunkt-Hervorhebung (active-link) und dynamische Jahreszahl im Footer.
+- **Komfort-Funktionen:** One-Click-Kopierfunktion für den Kontakthinweis über die Clipboard-API mit Statusmeldung, aktive Menüpunkt-Hervorhebung (active-link) und dynamische Jahreszahl im Footer.
 - **Responsive Design:** Optimierte Darstellung für Desktop, Tablet und Smartphone mittels CSS Grid, Flexbox und Media Queries (768px & 480px).
 - **Datenschutz & Rechtssicherheit:** Umsetzung nach dem Prinzip der *Datensparsamkeit* (keine Cookies oder Tracking-Tools) sowie transparenter Hinweis im Footer zu Hosting (*GitHub Pages*) und privater Nutzung (*DDG / DSGVO*).
 
@@ -43,6 +43,7 @@ MeinBewerbung/
         └──profilAska.png        # Profilbild
 ```
 
-## 🎯 Nächste Schritte 
-   - Deployment der Webseite über **GitHub Pages**.
-   - Erweiterung um ein Datenbank-&-REST-API-Projekt (SQL/JSON) im nächsten Umschulungsabschnitt.
+## 🚀 Weiterführende Projekte auf GitHub
+
+* **[NewYearShop] (https://github.com/ZoranaTV/NewYearShop):** Modulare Python-Konsolenanwendung mit Warenkorb-, Rabatt- und Steuerlogik.
+* **[Patientenverwaltung] (https://github.com/ZoranaTV/Patientenverwaltung):** Grafische Desktop-Anwendung in Python mit Tkinter (GUI) und relationaler SQLite-Datenbank.
